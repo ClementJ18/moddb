@@ -8,6 +8,17 @@ The page attempt to keep a clear list of breaking/non-breaking changes and new f
    :local:
    :backlinks: none
 
+v0.16.1
+-----------
+Bug Fixes
+###########
+* Fix list pagination by reading page links
+* Fix nested with client: blocks crashing and leaking the client session
+* Fix Comment.approved and karma for comments awaiting approval
+* Fix karma parsing multi-digit values
+* Fix undelete_comment calling a removed method
+* Fix delete_comment/undelete_comment not finding replies
+* Document that only requests inside with client: use the client session
 
 v0.16.0
 -----------
